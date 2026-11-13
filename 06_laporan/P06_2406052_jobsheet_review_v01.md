@@ -50,12 +50,12 @@ Catatan: Berkas disimpan pada folder 04_model_analisis/P06/SIA/.
 
 D. Checklist Kelengkapan Diagram
 
-[x] Terdapat tepat satu initial node dan minimal satu activity final node.
+[☑️] Terdapat tepat satu initial node dan minimal satu activity final node.
 
-[x] Setiap cabang decision memiliki guard bersyarat yang saling lepas.
+[☑️] Setiap cabang decision memiliki guard bersyarat yang saling lepas.
 
-[x] Pasangan fork selalu disatukan kembali oleh join.
+[☑️] Pasangan fork selalu disatukan kembali oleh join.
 
-[x] Setiap action ditempatkan pada swimlane aktor yang sesuai dengan tabel skenario.
+[☑️] Setiap action ditempatkan pada swimlane aktor yang sesuai dengan tabel skenario.
 
-[x] Keterlacakan terjaga: tidak ada fitur tambahan di luar tabel skenario Pertemuan 5.
+[☑️] Keterlacakan terjaga: tidak ada fitur tambahan di luar tabel skenario Pertemuan 5.
