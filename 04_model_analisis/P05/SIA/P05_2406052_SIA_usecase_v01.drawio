@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="uc1" name="Use Case SIA">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="frame" value="Sistem Informasi Akademik" style="shape=umlFrame;whiteSpace=wrap;html=1;width=120;height=25;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="75" y="115" width="375" height="410" as="geometry"/>
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="civ" value="Civitas&#xa;Akademik" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="255" y="10" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="mhs" value="Mahasiswa" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="23" y="255" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="dsn" value="Dosen" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="485" y="145" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="pa" value="Dosen PA" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="485" y="257" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="staf" value="Staf Akademik" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="485" y="397" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Biru -->
+        <mxCell id="uc02" value="SLA-UC02&#xa;Lihat Kalender Akademik" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="150" width="115" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc01" value="SLA-UC01&#xa;Lihat Jadwal Kuliah" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="240" y="150" width="95" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Merah -->
+        <mxCell id="uc08" value="SLA-UC08&#xa;Input Nilai Mahasiswa" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="138" width="105" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc09" value="SLA-UC09&#xa;Hitung Nilai Akhir" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="188" width="105" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Hijau -->
+        <mxCell id="uc03" value="SLA-UC03&#xa;Susun Rencana Studi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="228" width="115" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc04" value="SLA-UC04&#xa;Cek Prasyarat Mata Kuliah" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="240" y="228" width="105" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc05" value="SLA-UC05&#xa;Cetak Bukti Rencana Studi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="283" width="115" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Ungu -->
+        <mxCell id="uc10" value="SLA-UC10&#xa;Verifikasi Rencana Studi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="252" width="105" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Kuning -->
+        <mxCell id="uc06" value="SLA-UC06&#xa;Lihat Transkrip Nilai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="338" width="115" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc07" value="SLA-UC07&#xa;Unduh Transkrip (PDF)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="393" width="115" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Oranye -->
+        <mxCell id="uc12" value="SLA-UC12&#xa;Tambah Data" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="235" y="312" width="75" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc13" value="SLA-UC13&#xa;Ubah Data" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="235" y="360" width="75" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc14" value="SLA-UC14&#xa;Hapus Data" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="235" y="407" width="75" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc11" value="SLA-UC11&#xa;Kelola Data Mahasiswa" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="353" width="105" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc15" value="SLA-UC15&#xa;Kelola Jadwal Kuliah" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="437" width="105" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalisasi aktor -->
+        <mxCell id="g1" style="endArrow=block;endFill=0;endSize=10;html=1;rounded=0;" edge="1" parent="1" source="mhs" target="civ">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="38" y="40"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="g2" style="endArrow=block;endFill=0;endSize=10;html=1;rounded=0;" edge="1" parent="1" source="dsn" target="civ">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Asosiasi -->
+        <mxCell id="a1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="civ" target="uc02"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="civ" target="uc01"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="mhs" target="uc03"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="mhs" target="uc06"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="dsn" target="uc08"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="pa" target="uc10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="staf" target="uc11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="staf" target="uc15"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- Include -->
+        <mxCell id="i1" value="«include»" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=7;" edge="1" parent="1" source="uc08" target="uc09"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="i2" value="«include»" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=7;" edge="1" parent="1" source="uc03" target="uc04"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- Extend -->
+        <mxCell id="e1" value="«extend»" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=7;" edge="1" parent="1" source="uc05" target="uc03"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="«extend»" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=7;" edge="1" parent="1" source="uc07" target="uc06"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- CRUD -> Kelola -->
+        <mxCell id="c1" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="uc12" target="uc11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c2" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="uc13" target="uc11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c3" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="uc14" target="uc11"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,11 @@
+1. ID artefak : LAB-P04-UC
+2. Judul : Activity Diagram: Dari Skenario ke Alur Aktivitas
+3. Pertemuan : 04
+4. Sumber kebutuhan : LAB-R01; LAB-R02
+5. Jenis/status : Use case diagram / LATIHAN NOTASI
+6. Kakas : [Draw.io]
+7. Pembuat : Rindam Susilo- 2406052
+8. Versi dan tanggal : v01 / [12 november 2026]
+9. Asumsi : Hak akses sesuai; autentikasi di luar latihan
+10. Pemeriksaan : [-]
+11. Riwayat revisi : [-]
